@@ -1,0 +1,29 @@
+SONORA 7 — Édition PWA
+© R.Dada Saronambola
+
+PUBLICATION SUR GITHUB PAGES
+1. Décompressez SONORA_PWA.zip.
+2. Copiez TOUS les fichiers et le dossier icons/ à la racine de votre dépôt GitHub, y compris .nojekyll.
+3. Settings > Pages > Build and deployment > Deploy from a branch > main > / (root) > Save.
+4. Ouvrez l’adresse HTTPS fournie par GitHub Pages.
+5. Une fois le message « noyau hors ligne disponible » affiché, utilisez « Installer l’application ».
+   Android : Chrome ; iOS : Safari > Partager > Sur l’écran d’accueil ; ordinateur : Chrome/Edge.
+
+HORS LIGNE
+Le service worker conserve l’application HTML, les sons embarqués et les icônes.
+Les calculs locaux, synthèses vibrationnelles, décodage SONORA/Morse, import TXT et audio,
+les thèmes et la langue fonctionnent sans connexion après la première visite réussie.
+Le microphone/caméra requièrent un navigateur compatible et une autorisation.
+Word et PDF chargent des bibliothèques externes ; elles sont mises en cache lors de leur
+utilisation réussie lorsque possible, mais leur fonctionnement hors ligne n’est pas garanti.
+L’IA photo, les services de reconnaissance vocale et les liens scientifiques peuvent exiger Internet.
+La synthèse vocale dépend des voix installées. Le cache peut être supprimé par le navigateur.
+Les résultats en cours ne sont pas sauvegardés automatiquement par le service worker : exportez-les.
+
+MISE À JOUR
+Publiez tous les fichiers modifiés ensemble. Incrémentez VERSION dans sw.js à chaque version.
+Une mise à jour en attente peut être appliquée via « Mettre à jour », après export des résultats.
+
+TEST LOCAL (avec Python installé)
+Dans le dossier de l’application : python -m http.server 8000
+Puis ouvrez http://localhost:8000. Ne double-cliquez pas sur index.html pour tester le mode PWA.
