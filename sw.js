@@ -1,6 +1,6 @@
-/* SONORA 10 — Mise à jour complète · cache v2 */
+/* SONORA 11 — Mise à jour complète · cache v2 */
 const PREFIX = 'sonora9:' + self.registration.scope + ':';
-const CACHE = PREFIX + 'dual-v3';
+const CACHE = PREFIX + 'bessel-v11-1';
 const CORE = ['./','./index.html','./pwa.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png'];
 const INDEX = new URL('./index.html', self.registration.scope).href;
 const CORE_URLS = new Set(CORE.map(p => new URL(p, self.registration.scope).href));

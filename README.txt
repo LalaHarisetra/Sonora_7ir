@@ -1,5 +1,4 @@
-SONORA 10 — Lettres A–Z ou chiffres SAFI · Cymatique
+SONORA 11 — SAFI · Cymatique Bessel
 © R.Dada Saronambola
-
-GitHub Pages : extraire tous les fichiers à la racine du dépôt existant, remplacer index.html, sw.js, pwa.js, manifest.webmanifest et icons/. Commit changes. Ouvrir le site puis Mettre à jour si proposé.
-Le mode Lettres ignore espaces, chiffres et accents (lettres de base). Les fréquences sont des conventions. Le décodage SONORA suppose un signal codé à 1×, pas une parole naturelle.
+Décompresser et remplacer les fichiers à la racine du dépôt GitHub Pages existant. Conserver le même chemin. Après déploiement, cliquer sur Mettre à jour si proposé.
+Nouveau : 4 géométries, 6 visualisations, Bessel J/I, fréquence manuelle, modes propres, amortissement, export PNG. Les autres fonctionnalités SONORA 10 sont conservées. Modèles idéalisés, sans mesure mécanique réelle.
